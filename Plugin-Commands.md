@@ -25,3 +25,20 @@ The CommandAction is an interface with two methods. They are ```onCommand()``` a
 
 ####onHelp()
 ```onHelp()``` activates when a user sends the help command to view the help of the command.
+
+###Example
+An example command.
+```java
+//The simplest way to create a command with only one trigger
+Command example = new Command(this, "example", new CommandAction() {
+	@Override
+	public void onCommand(Server server, String channel, String sender, String login, String hostname, String additional) {
+		log("Command was issued.");
+	}
+
+	@Override
+	public void onHelp(Server server, String channel, String sender, String login, String hostname, String additional) {
+		log("Command help was issued.");
+	}
+});
+```
