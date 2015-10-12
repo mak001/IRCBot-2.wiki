@@ -2,4 +2,6 @@
 * [Plugins](Plugins)
      * [Commands](Plugin-Commands)
      * [Listeners](Plugin-Listeners)
+     * [Example](Plugin-Example)
+* [Other](Other)
 * [FAQ](FAQ)
