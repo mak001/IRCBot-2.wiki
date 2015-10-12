@@ -2,6 +2,7 @@
 * [Plugins](Plugins)
      * [Commands](Plugin-Commands)
      * [Listeners](Plugin-Listeners)
+     * [Sending Messages](Plugin-Messages)
      * [Example](Plugin-Example)
 * [Other](Other)
 * [FAQ](FAQ)
