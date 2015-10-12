@@ -18,7 +18,10 @@ Command(Plugin plugin, String[] command, String permission, CommandAction comman
 
 
 ###CommandAction
-####onCommand()
+The CommandAction is an interface with two methods. They are ```onCommand()``` and ```onHelp()```.
 
+####onCommand()
+```onCommand()``` activates when a command is sent that matches one of the Command's trigger Strings.
 
 ####onHelp()
+```onHelp()``` activates when a user sends the help command to view the help of the command.
