@@ -13,6 +13,3 @@ Optional fields are description, version, and website. The description and websi
        description = "A manifest with all the optional fields filled out.", 
        website = "example.com", version = 1.0)
 ```
-
-
-#Listeners
